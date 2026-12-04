@@ -22,7 +22,7 @@ jobs:
     steps:
     - uses: actions/checkout@v2
     - name: Check for failure labels
-      uses: RandellDawson/fail-with-these-labels-action@master
+      uses: RandellDawson/fail-with-these-labels-action@main
       with:
         repo-token: ${{ secrets.GITHUB_TOKEN }}
         labels-to-fail: "status: blocked,status: i18n review required"
