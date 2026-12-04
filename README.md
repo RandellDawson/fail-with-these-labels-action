@@ -1,3 +1,11 @@
+## Archived — No Longer Maintained
+
+This repository is no longer actively maintained and is preserved for historical reference.
+
+The code may no longer be compatible with current APIs or dependencies.
+
+---
+
 To install locally, use `npm install`, then build the action locally using `ncc build index.js`.  This will create a bundled version in `dist` which is referenced in the `action.yml` file.
 
 To add this action to a workflow, add the following to `.github/workflows/labels-to-fail.yml`
